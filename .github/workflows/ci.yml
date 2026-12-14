@@ -4,7 +4,14 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:  # Permite ejecución manual
+      - develop
+
+  pull_request:
+    branches:
+      - main
+      - develop
+
+  workflow_dispatch:
 
 permissions:
   contents: read      # Mínimo privilegio de seguridad
